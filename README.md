@@ -18,10 +18,11 @@ becoming a Full-Stack Developer.
 
 ## Featured Projects
 
-### Coin Flip Game
+### [CoinFlipGame](https://github.com/ArtSplats/CoinFlipGame)
 
 An interactive java game featuring probability,
 currency management, and upgrade mechanics.
+**Technologies:** Java, Eclipse, Git, GitHub
 
 ## Currently Learning
 - MySQL and SQL
@@ -40,3 +41,6 @@ University of Central Florida
 •	ESB Certified – Entrepreneurship and Small Business
 •	Master Entrepreneurship Industry Certification
 •	Lifeguard Certification with CPR/AED
+
+## Certifications in progress
+- GitHub Foundations (GH-900)
